@@ -20,6 +20,7 @@
 | Case Study 结构示例 | [校园服务案例](case-studies/case-01-campus-service.md) | 真实记录、节点、反馈、迭代与贡献范围 |
 | 平面进阶练习与应用 | [平面设计记录](advanced/graphic-design/README.md) | 几何辅助线、光学修正、Critique、必要媒介输出及检查 |
 | 图形学学习 | [GAMES101 笔记](advanced/games101-notes.md) | 至少变换、光栅化、着色的理解、对应关系与验证过程 |
+| Shader 尝试 | [作品集卡片的着色记录](advanced/games101-notes.md#shader-尝试) | 源文件或项目链接、效果预览、参数前后对照与本人取舍 |
 | Three.js 组件 | [演示与运行说明](threejs/README.md) | 在线演示或可复现本地运行、源码版本与入口、参数和验证 |
 | 资产来源与授权 | [授权清单](assets/LICENSE.md) | 字体、图片、模型、贴图与代码等实际使用项 |
 
