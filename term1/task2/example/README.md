@@ -5,8 +5,9 @@
 
 - 假想的提交者: `example-student`
 - 主题: 虚构社团「星野天文社」2026 秋季招新
-- Figma 链接: `https://www.figma.com/design/xxxxxxxx/星野天文社招新宣传物料`(示例占位, 实际替换为你的项目链接, 并开启查看权限)
-- 提交日期 / 版本：`<日期> / <Figma 文件内版本>`。以下节点位置是组织示例，提交时替换为实际节点链接；在首 Page 标出版本与 README 入口。
+- 本例用 Figma 制作海报、社交配图、Banner 和门票四种物料。作业下限为三种，工具可自选。
+- Figma 链接：`https://www.figma.com/design/xxxxxxxx/星野天文社招新宣传物料`（示例占位）。使用可分享的项目时填写实际链接并开放查看权限；使用本地方案时在这里附低保真原型图，面试时打开展示。
+- 提交日期 / 版本：`<日期> / <设计文件版本>`。在首 Page 标出版本与 README 入口，下面列出首 Page 及主要 Frame 的位置。
 
 ## 阅读与证据入口
 
@@ -31,13 +32,13 @@ example
 
 ## Figma Pages / Sections 结构
 
-| 顺序 | Page | 内容 |
+| Page | Section | 内容 |
 | --- | --- | --- |
-| 1 | `01_Preview` | 主视觉海报置于首位, 并集中展示四类物料的最终效果 |
-| 2 | `02_Final` | 各物料的正式 Frame、实际尺寸、目标媒介与使用方式 |
-| 3 | `03_Foundations` | Grid、Spacing、Typography、Color、Radius 与 Variables |
-| 4 | `04_Components-Assets` | 组件、图形元素、可编辑艺术字、图片与图标来源说明 |
-| 5 | `05_Process` | 参考案例、草图、早期方案、迭代对照、打印校色与最终取舍 |
+| `01_Preview` | — | 主视觉海报置于首位，并集中展示四类物料的最终效果 |
+| 设计文件 | `02_Final` | 各物料的正式 Frame、实际尺寸、目标媒介与使用方式 |
+| 设计文件 | `03_Foundations` | Grid、Spacing、Typography、Color、Radius 与 Variables |
+| 设计文件 | `04_Components-Assets` | 组件、图形元素、可编辑艺术字、图片与图标来源说明 |
+| 设计文件 | `05_Process` | 参考案例、草图、早期方案、迭代对照、打印校色与最终取舍 |
 
 ## 各物料与使用场景
 

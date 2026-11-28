@@ -6,11 +6,11 @@
 
 | 任务 | 时间段 | 提交目录 |
 | --- | --- | --- |
-| [task1](https://github.com/west2-online/learn-design/blob/main/steps/term1/task1.md) | 2026/08/31-2026/09/14 | [task1](task1/) |
-| [task2](https://github.com/west2-online/learn-design/blob/main/steps/term1/task2.md) | 2026/09/15-2026/10/04 | [task2](task2/) |
-| [task3](https://github.com/west2-online/learn-design/blob/main/steps/term1/task3.md) | 2026/10/05-2026/10/21 | [task3](task3/) |
-| [task4](https://github.com/west2-online/learn-design/blob/main/steps/term1/task4.md) | 2026/10/22-2026/11/22 | [task4](task4/) |
-| [task5](https://github.com/west2-online/learn-design/blob/main/steps/term1/task5.md) | 2026/11/23-2027/01/05 | [task5](task5/) |
+| [task1](https://github.com/west2-online/learn-design/blob/main/steps/term1/task1.md) | 2026/09/30-2026/10/14 | [task1](task1/) |
+| [task2](https://github.com/west2-online/learn-design/blob/main/steps/term1/task2.md) | 2026/10/15-2026/10/31 | [task2](task2/) |
+| [task3](https://github.com/west2-online/learn-design/blob/main/steps/term1/task3.md) | 2026/11/01-2026/11/21 | [task3](task3/) |
+| [task4](https://github.com/west2-online/learn-design/blob/main/steps/term1/task4.md) | 2026/11/22-2026/12/07 | [task4](task4/) |
+| [task5](https://github.com/west2-online/learn-design/blob/main/steps/term1/task5.md) | 2026/12/08-2027/01/05 | [task5](task5/) |
 | [task6](https://github.com/west2-online/learn-design/blob/main/steps/term1/task6.md) | 2027/01/06-2027/01/22 | [task6](task6/) |
 
 ## 目录规范
@@ -30,4 +30,4 @@ term1
 
 - 在对应任务的目录下, 创建以你的 **GitHub ID** 命名的文件夹, 将作业放入其中
 - 请先阅读该任务目录下的 `README.md` 与 `example` 范例, 再组织你的提交
-- 提交流程请见仓库根目录 [README](../../README.md)
+- 提交流程请见仓库根目录 [README](../README.md)

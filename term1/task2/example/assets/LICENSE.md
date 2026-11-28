@@ -7,7 +7,7 @@
 | 资产 | 来源 | 授权 | 用途 |
 | --- | --- | --- | --- |
 | 思源黑体 Source Han Sans | [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans) | SIL OFL 1.1, 可免费商用 | 正文与信息文字 |
-| 「星野」标题艺术字 | 原创, 基于思源黑体骨架自绘 | 原创 | 主视觉标题字, 可编辑结构见 Figma 的 `04_Components-Assets` Page |
+| 「星野」标题艺术字 | 原创, 基于思源黑体骨架自绘 | 原创 | 主视觉标题字, 可编辑结构见 Figma 的 `04_Components-Assets` 分区 |
 
 ## 图片 / 图标
 
